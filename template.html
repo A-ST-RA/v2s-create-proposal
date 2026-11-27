@@ -136,6 +136,9 @@
     .table-scroll { overflow: visible; }
     .section { break-before: page; }
     .section--cover { break-before: auto; break-after: page; }
+    /* тёмные секции заливают всю страницу чёрным */
+    .section--dark { min-height: 296.3mm; }
+    .section--cover { min-height: 293mm; } /* + hazard 14px сверху = ровно страница */
     .card, .metric, .plan-item, thead, tr { break-inside: avoid; }
     h2, h3 { break-after: avoid; }
   }
@@ -369,6 +372,14 @@
       <div class="card-head"><h3>Что входит в работу</h3></div>
       <div class="frow"><div class="frow-label">документы</div><div class="frow-text">Политика конфиденциальности, согласие на обработку персональных данных в каждой форме, уведомление (оферта) на сайте</div></div>
       <div class="frow"><div class="frow-label">роскомнадзор</div><div class="frow-text">Помогаем с заполнением уведомления об обработке персональных данных. Подача - за вами, это делает владелец сайта</div></div>
+    </div>
+  </div>
+</section>
+<section class="section section--dark" aria-label="152-ФЗ риски">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">08 / закон - риски</p>
+      <h2>Почему это важно</h2>
     </div>
     <div class="card card--dark">
       <div class="card-head"><h3 style="color:var(--red-bright)">Риски, если делать без нас или игнорировать</h3></div>
